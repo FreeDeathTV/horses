@@ -1,0 +1,23 @@
+{
+  "cv_auc_mean": 0.8916734240414377,
+  "cv_auc_std": 0.004571588946165794,
+  "cv_logloss_mean": 0.35362108926786884,
+  "cv_brier_mean": 0.11984203879199237,
+  "n_samples": 46237,
+  "n_races": 4768,
+  "top3_rate": 0.30886519454116834,
+  "model_type": "gbm",
+  "mode": "pure",
+  "n_features": 9,
+  "features": [
+    "field_inverse",
+    "draw_numeric",
+    "age_numeric",
+    "lbs_diff_from_min",
+    "jockey_top3_rate",
+    "trainer_top3_rate",
+    "course_suitability",
+    "distance_suitability",
+    "going_suitability"
+  ]
+}

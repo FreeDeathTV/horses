@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HorseFeatures",
+  "description": "7-element numeric feature vector for Top-3 prediction",
+  "type": "object",
+  "required": [
+    "implied_probability",
+    "form",
+    "consistency",
+    "distance",
+    "jockey",
+    "trainer_win_rate",
+    "field"
+  ],
+  "properties": {
+    "implied_probability": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "1 / decimal_odds"
+    },
+    "form": {
+      "type": "number",
+      "minimum": 0,
+      "description": "Recent performance momentum score"
+    },
+    "consistency": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "1 / (1 + std_finish_last_5)"
+    },
+    "distance": {
+      "type": "number",
+      "minimum": 0,
+      "description": "1 / avg_finish_same_distance"
+    },
+    "jockey": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "jockey_win_rate * 0.6 + jockey_top3_rate * 0.4"
+    },
+    "trainer_win_rate": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Trainer win rate as-is"
+    },
+    "field": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1,
+      "description": "1 / num_horses_in_race"
+    }
+  }
+}
+
